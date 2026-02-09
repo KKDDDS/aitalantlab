@@ -1,0 +1,104 @@
+/* Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+html,
+body,
+[class*="css"] {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #f8f9fa;
+    border-right: 1px solid #dee2e6;
+}
+
+/* Titles */
+h1 {
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+h2,
+h3 {
+    color: #34495e;
+}
+
+/* Setup Card Style */
+div.stButton>button {
+    background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+div.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Chat Message Styles */
+.stChatMessage {
+    background-color: transparent;
+}
+
+[data-testid="stChatMessageContent"] {
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+div[data-testid="stChatMessageContent"] p {
+    font-size: 1rem;
+}
+
+/* User Message Bubble */
+div[data-testid="stChatMessageContent"] {
+    background-color: #f1f3f4;
+    color: #000;
+}
+
+div[data-testid="stChatMessageContent"]:has(div[aria-label="user"]) {
+    background-color: #e3f2fd;
+}
+
+/* Calendar Grid */
+.calendar-day {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 2px;
+    min-height: 100px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.calendar-day:hover {
+    transform: scale(1.02);
+    border-color: #4b6cb7;
+}
+
+.calendar-date {
+    font-weight: bold;
+    color: #4b6cb7;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.calendar-focus {
+    font-size: 0.9rem;
+    color: #555;
+    background-color: #f8f9fa;
+    padding: 4px;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+.workout-item {
+    font-size: 0.8rem;
+    color: #777;
+    margin-top: 2px;
+}

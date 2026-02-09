@@ -1,0 +1,519 @@
+{
+  "health_plan": {
+    "analysis": "사용자의 BMI는 22.86으로 정상 범주에 속하며, 체지방률은 20%로 적정 수준이지만 근육량 증가를 목표로 한다면 약간 낮출 여지가 있습니다. 사용자는 '활동적'인 라이프스타일을 유지하고 있으므로, 근육 증가를 위해 추가적인 칼로리와 고강도 훈련이 필요합니다. 4주 주기화 전략을 활용하여 적응, 성장, 한계 돌파, 디로딩 단계를 포함한 체계적인 계획을 설계했습니다.",
+    "nutrition": {
+      "calories": "2500kcal",
+      "protein": "140g",
+      "focus": "근육 증가를 위해 하루 약 250~500kcal의 칼로리 초과 섭취를 유지하며, 단백질 섭취량을 1.8g/kg 이상으로 설정하였습니다. 복합 탄수화물과 건강한 지방을 균형 있게 포함하세요."
+    },
+    "routines": {
+      "Lower_Body_A": [
+        "스쿼트 3x12",
+        "런지 3x12",
+        "레그익스텐션 3x15",
+        "레그컬 3x15",
+        "플랭크 3x30초"
+      ],
+      "Lower_Body_Heavy": [
+        "스쿼트 5x5 (고중량)",
+        "레그프레스 4x8",
+        "루마니안 데드리프트 3x10",
+        "힙쓰러스트 3x12"
+      ],
+      "Upper_Body_Push": [
+        "벤치프레스 3x10",
+        "오버헤드프레스 3x12",
+        "푸쉬업 3x15",
+        "트라이셉스 딥 3x12"
+      ],
+      "Upper_Body_Pull": [
+        "풀업 3x8",
+        "바벨로우 3x10",
+        "덤벨컬 3x12",
+        "페이스풀 3x15"
+      ],
+      "Active_Recovery": [
+        "전신 스트레칭 20분",
+        "요가 또는 가벼운 산책 30분"
+      ],
+      "Rest": []
+    },
+    "plan_blueprint": [
+      {
+        "day": 1,
+        "routine_key": "Lower_Body_A",
+        "day_label": "금",
+        "focus": "하체 (적응)"
+      },
+      {
+        "day": 2,
+        "routine_key": "Upper_Body_Push",
+        "day_label": "토",
+        "focus": "상체 밀기"
+      },
+      {
+        "day": 3,
+        "routine_key": "Rest",
+        "day_label": "일",
+        "focus": "완전 휴식"
+      },
+      {
+        "day": 4,
+        "routine_key": "Upper_Body_Pull",
+        "day_label": "월",
+        "focus": "상체 당기기 (적응)"
+      },
+      {
+        "day": 5,
+        "routine_key": "Lower_Body_Heavy",
+        "day_label": "화",
+        "focus": "하체 (고중량)"
+      },
+      {
+        "day": 6,
+        "routine_key": "Active_Recovery",
+        "day_label": "수",
+        "focus": "활동적 회복"
+      },
+      {
+        "day": 7,
+        "routine_key": "Rest",
+        "day_label": "목",
+        "focus": "완전 휴식"
+      },
+      {
+        "day": 8,
+        "routine_key": "Lower_Body_A",
+        "day_label": "금",
+        "focus": "하체 (과부하)"
+      },
+      {
+        "day": 9,
+        "routine_key": "Upper_Body_Push",
+        "day_label": "토",
+        "focus": "상체 밀기"
+      },
+      {
+        "day": 10,
+        "routine_key": "Rest",
+        "day_label": "일",
+        "focus": "완전 휴식"
+      },
+      {
+        "day": 11,
+        "routine_key": "Upper_Body_Pull",
+        "day_label": "월",
+        "focus": "상체 당기기 (과부하)"
+      },
+      {
+        "day": 12,
+        "routine_key": "Lower_Body_Heavy",
+        "day_label": "화",
+        "focus": "하체 (고중량)"
+      },
+      {
+        "day": 13,
+        "routine_key": "Active_Recovery",
+        "day_label": "수",
+        "focus": "활동적 회복"
+      },
+      {
+        "day": 14,
+        "routine_key": "Rest",
+        "day_label": "목",
+        "focus": "완전 휴식"
+      },
+      {
+        "day": 15,
+        "routine_key": "Lower_Body_A",
+        "day_label": "금",
+        "focus": "하체 (고강도)"
+      },
+      {
+        "day": 16,
+        "routine_key": "Upper_Body_Push",
+        "day_label": "토",
+        "focus": "상체 밀기"
+      },
+      {
+        "day": 17,
+        "routine_key": "Rest",
+        "day_label": "일",
+        "focus": "완전 휴식"
+      },
+      {
+        "day": 18,
+        "routine_key": "Upper_Body_Pull",
+        "day_label": "월",
+        "focus": "상체 당기기 (고강도)"
+      },
+      {
+        "day": 19,
+        "routine_key": "Lower_Body_Heavy",
+        "day_label": "화",
+        "focus": "하체 (극한)"
+      },
+      {
+        "day": 20,
+        "routine_key": "Active_Recovery",
+        "day_label": "수",
+        "focus": "활동적 회복"
+      },
+      {
+        "day": 21,
+        "routine_key": "Rest",
+        "day_label": "목",
+        "focus": "완전 휴식"
+      },
+      {
+        "day": 22,
+        "routine_key": "Lower_Body_A",
+        "day_label": "금",
+        "focus": "하체 (회복)"
+      },
+      {
+        "day": 23,
+        "routine_key": "Upper_Body_Push",
+        "day_label": "토",
+        "focus": "상체 밀기 (회복)"
+      },
+      {
+        "day": 24,
+        "routine_key": "Rest",
+        "day_label": "일",
+        "focus": "완전 휴식"
+      },
+      {
+        "day": 25,
+        "routine_key": "Upper_Body_Pull",
+        "day_label": "월",
+        "focus": "상체 당기기 (회복)"
+      },
+      {
+        "day": 26,
+        "routine_key": "Lower_Body_Heavy",
+        "day_label": "화",
+        "focus": "하체 (회복)"
+      },
+      {
+        "day": 27,
+        "routine_key": "Active_Recovery",
+        "day_label": "수",
+        "focus": "활동적 회복"
+      },
+      {
+        "day": 28,
+        "routine_key": "Rest",
+        "day_label": "목",
+        "focus": "완전 휴식"
+      }
+    ],
+    "daily_tips": [
+      "운동 후 단백질 쉐이크로 근육 회복을 돕습니다.",
+      "충분한 수면(7~9시간)을 통해 근육 성장과 회복을 지원하세요.",
+      "물을 하루 2.5리터 이상 섭취하여 수분 균형을 유지하세요.",
+      "운동 전 스트레칭과 워밍업을 통해 부상을 예방하세요.",
+      "매주 자신의 진도를 기록하고, 점진적으로 중량을 늘리세요."
+    ],
+    "schedule": [
+      {
+        "date": "2026-02-06",
+        "day_label": "금",
+        "focus": "하체 (적응)",
+        "exercises": [
+          "스쿼트 3x12",
+          "런지 3x12",
+          "레그익스텐션 3x15",
+          "레그컬 3x15",
+          "플랭크 3x30초"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-07",
+        "day_label": "토",
+        "focus": "상체 밀기",
+        "exercises": [
+          "벤치프레스 3x10",
+          "오버헤드프레스 3x12",
+          "푸쉬업 3x15",
+          "트라이셉스 딥 3x12"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-08",
+        "day_label": "일",
+        "focus": "완전 휴식",
+        "exercises": [],
+        "completed": false
+      },
+      {
+        "date": "2026-02-09",
+        "day_label": "월",
+        "focus": "상체 당기기 (적응)",
+        "exercises": [
+          "풀업 3x8",
+          "바벨로우 3x10",
+          "덤벨컬 3x12",
+          "페이스풀 3x15"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-10",
+        "day_label": "화",
+        "focus": "하체 (고중량)",
+        "exercises": [
+          "스쿼트 5x5 (고중량)",
+          "레그프레스 4x8",
+          "루마니안 데드리프트 3x10",
+          "힙쓰러스트 3x12"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-11",
+        "day_label": "수",
+        "focus": "활동적 회복",
+        "exercises": [
+          "전신 스트레칭 20분",
+          "요가 또는 가벼운 산책 30분"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-12",
+        "day_label": "목",
+        "focus": "완전 휴식",
+        "exercises": [],
+        "completed": false
+      },
+      {
+        "date": "2026-02-13",
+        "day_label": "금",
+        "focus": "하체 (과부하)",
+        "exercises": [
+          "스쿼트 3x12",
+          "런지 3x12",
+          "레그익스텐션 3x15",
+          "레그컬 3x15",
+          "플랭크 3x30초"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-14",
+        "day_label": "토",
+        "focus": "상체 밀기",
+        "exercises": [
+          "벤치프레스 3x10",
+          "오버헤드프레스 3x12",
+          "푸쉬업 3x15",
+          "트라이셉스 딥 3x12"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-15",
+        "day_label": "일",
+        "focus": "완전 휴식",
+        "exercises": [],
+        "completed": false
+      },
+      {
+        "date": "2026-02-16",
+        "day_label": "월",
+        "focus": "상체 당기기 (과부하)",
+        "exercises": [
+          "풀업 3x8",
+          "바벨로우 3x10",
+          "덤벨컬 3x12",
+          "페이스풀 3x15"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-17",
+        "day_label": "화",
+        "focus": "하체 (고중량)",
+        "exercises": [
+          "스쿼트 5x5 (고중량)",
+          "레그프레스 4x8",
+          "루마니안 데드리프트 3x10",
+          "힙쓰러스트 3x12"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-18",
+        "day_label": "수",
+        "focus": "활동적 회복",
+        "exercises": [
+          "전신 스트레칭 20분",
+          "요가 또는 가벼운 산책 30분"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-19",
+        "day_label": "목",
+        "focus": "완전 휴식",
+        "exercises": [],
+        "completed": false
+      },
+      {
+        "date": "2026-02-20",
+        "day_label": "금",
+        "focus": "하체 (고강도)",
+        "exercises": [
+          "스쿼트 3x12",
+          "런지 3x12",
+          "레그익스텐션 3x15",
+          "레그컬 3x15",
+          "플랭크 3x30초"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-21",
+        "day_label": "토",
+        "focus": "상체 밀기",
+        "exercises": [
+          "벤치프레스 3x10",
+          "오버헤드프레스 3x12",
+          "푸쉬업 3x15",
+          "트라이셉스 딥 3x12"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-22",
+        "day_label": "일",
+        "focus": "완전 휴식",
+        "exercises": [],
+        "completed": false
+      },
+      {
+        "date": "2026-02-23",
+        "day_label": "월",
+        "focus": "상체 당기기 (고강도)",
+        "exercises": [
+          "풀업 3x8",
+          "바벨로우 3x10",
+          "덤벨컬 3x12",
+          "페이스풀 3x15"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-24",
+        "day_label": "화",
+        "focus": "하체 (극한)",
+        "exercises": [
+          "스쿼트 5x5 (고중량)",
+          "레그프레스 4x8",
+          "루마니안 데드리프트 3x10",
+          "힙쓰러스트 3x12"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-25",
+        "day_label": "수",
+        "focus": "활동적 회복",
+        "exercises": [
+          "전신 스트레칭 20분",
+          "요가 또는 가벼운 산책 30분"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-26",
+        "day_label": "목",
+        "focus": "완전 휴식",
+        "exercises": [],
+        "completed": false
+      },
+      {
+        "date": "2026-02-27",
+        "day_label": "금",
+        "focus": "하체 (회복)",
+        "exercises": [
+          "스쿼트 3x12",
+          "런지 3x12",
+          "레그익스텐션 3x15",
+          "레그컬 3x15",
+          "플랭크 3x30초"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-02-28",
+        "day_label": "토",
+        "focus": "상체 밀기 (회복)",
+        "exercises": [
+          "벤치프레스 3x10",
+          "오버헤드프레스 3x12",
+          "푸쉬업 3x15",
+          "트라이셉스 딥 3x12"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-03-01",
+        "day_label": "일",
+        "focus": "완전 휴식",
+        "exercises": [],
+        "completed": false
+      },
+      {
+        "date": "2026-03-02",
+        "day_label": "월",
+        "focus": "상체 당기기 (회복)",
+        "exercises": [
+          "풀업 3x8",
+          "바벨로우 3x10",
+          "덤벨컬 3x12",
+          "페이스풀 3x15"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-03-03",
+        "day_label": "화",
+        "focus": "하체 (회복)",
+        "exercises": [
+          "스쿼트 5x5 (고중량)",
+          "레그프레스 4x8",
+          "루마니안 데드리프트 3x10",
+          "힙쓰러스트 3x12"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-03-04",
+        "day_label": "수",
+        "focus": "활동적 회복",
+        "exercises": [
+          "전신 스트레칭 20분",
+          "요가 또는 가벼운 산책 30분"
+        ],
+        "completed": false
+      },
+      {
+        "date": "2026-03-05",
+        "day_label": "목",
+        "focus": "완전 휴식",
+        "exercises": [],
+        "completed": false
+      }
+    ]
+  },
+  "messages": [
+    {
+      "role": "ai",
+      "content": "### 🎉 분석 및 전략\n사용자의 BMI는 22.86으로 정상 범주에 속하며, 체지방률은 20%로 적정 수준이지만 근육량 증가를 목표로 한다면 약간 낮출 여지가 있습니다. 사용자는 '활동적'인 라이프스타일을 유지하고 있으므로, 근육 증가를 위해 추가적인 칼로리와 고강도 훈련이 필요합니다. 4주 주기화 전략을 활용하여 적응, 성장, 한계 돌파, 디로딩 단계를 포함한 체계적인 계획을 설계했습니다.\n\n---\n**✅ 플랜 생성 완료!**\n대시보드의 **식단 가이드**와 **운동 스케줄**이 업데이트되었습니다. \n**일일 팁**도 확인해보세요!\n"
+    }
+  ]
+}
